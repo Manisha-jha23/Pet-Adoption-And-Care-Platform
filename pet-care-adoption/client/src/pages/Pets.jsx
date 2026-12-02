@@ -1,6 +1,6 @@
-    import { useEffect, useState } from "react";
     import axios from "axios";
-    import PetCard from "../components/PetCard";
+import { useEffect, useState } from "react";
+import PetCard from "../components/PetCard";
 
     const Pets = () => {
     const [pets, setPets] = useState([]);
@@ -11,7 +11,7 @@
         const fetchPets = async () => {
         try {
             const response = await axios.get(
-            "http://localhost:5000/api/pets"
+            "https://pet-care-backend-4llj.onrender.com/api/pets"
             );
 
             setPets(response.data);

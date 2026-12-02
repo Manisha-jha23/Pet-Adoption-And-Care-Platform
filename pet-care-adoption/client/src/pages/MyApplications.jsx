@@ -1,6 +1,6 @@
 
-import { useEffect, useState } from "react";
 import axios from "axios";
+import { useEffect, useState } from "react";
 
 const MyApplications = () => {
   const [applications, setApplications] = useState([]);
@@ -18,7 +18,7 @@ const MyApplications = () => {
 
       try {
         const response = await axios.get(
-          "http://localhost:5000/api/adoptions/my-applications",
+          "https://pet-care-backend-4llj.onrender.com/api/adoptions/my-applications",
           {
             headers: {
               Authorization: `Bearer ${token}`,

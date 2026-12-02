@@ -1,6 +1,6 @@
 
-import { useEffect, useState } from "react";
 import axios from "axios";
+import { useEffect, useState } from "react";
 
 const AdoptPet = () => {
   const petId = window.location.pathname.split("/")[2];
@@ -26,7 +26,7 @@ const AdoptPet = () => {
     const fetchPet = async () => {
       try {
         const response = await axios.get(
-          `http://localhost:5000/api/pets/${petId}`
+          `https://pet-care-backend-4llj.onrender.com/api/pets/${petId}`
         );
 
         setPet(response.data);
@@ -63,7 +63,7 @@ const AdoptPet = () => {
       setMessage("");
 
       const response = await axios.post(
-        "http://localhost:5000/api/adoptions",
+        "https://pet-care-backend-4llj.onrender.com/api/adoptions",
         {
           pet: petId,
           ...formData,

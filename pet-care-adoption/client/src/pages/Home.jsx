@@ -1,5 +1,5 @@
-import { useEffect, useState } from "react";
 import axios from "axios";
+import { useEffect, useState } from "react";
 const Home = () => {
     const [pets, setPets] = useState([]);
 const [loading, setLoading] = useState(true);
@@ -8,7 +8,7 @@ useEffect(() => {
   const fetchPets = async () => {
     try {
       const response = await axios.get(
-        "http://localhost:5000/api/pets"
+        "https://pet-care-backend-4llj.onrender.com/api/pets"
       );
 
       setPets(response.data.slice(0, 3));
@@ -94,7 +94,7 @@ useEffect(() => {
           <div className="featured-pets-grid">
             {pets.map((pet) => {
               const imageUrl = pet.image?.startsWith("/uploads/")
-                ? `http://localhost:5000${pet.image}`
+                ? `https://pet-care-backend-4llj.onrender.com${pet.image}`
                 : pet.image;
 
               return (

@@ -1,5 +1,5 @@
-    import { useState } from "react";
     import axios from "axios";
+import { useState } from "react";
 
     const AddPet = () => {
     const [formData, setFormData] = useState({
@@ -58,7 +58,7 @@
         data.append("image", image);
 
         const response = await axios.post(
-            "http://localhost:5000/api/pets",
+            "https://pet-care-backend-4llj.onrender.com/api/pets",
             data
         );
 

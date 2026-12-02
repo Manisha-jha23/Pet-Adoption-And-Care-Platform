@@ -1,5 +1,5 @@
-import { useEffect, useState } from "react";
 import axios from "axios";
+import { useEffect, useState } from "react";
 
 const AdminDashboard = () => {
   const [adoptions, setAdoptions] = useState([]);
@@ -15,7 +15,7 @@ const AdminDashboard = () => {
       const token = localStorage.getItem("adminToken");
 
 const response = await axios.get(
-  "http://localhost:5000/api/adoptions",
+  "https://pet-care-backend-4llj.onrender.com/api/adoptions",
   {
     headers: {
       Authorization: `Bearer ${token}`,
@@ -38,7 +38,7 @@ const response = await axios.get(
       const token = localStorage.getItem("adminToken");
 
     await axios.put(
-      `http://localhost:5000/api/adoptions/${id}/status`,
+      `https://pet-care-backend-4llj.onrender.com/api/adoptions/${id}/status`,
       {
         status: status,
       },

@@ -1,7 +1,7 @@
 const PetCard = ({ pet }) => {
 
   const imageUrl = pet.image?.startsWith("/uploads/")
-    ? `http://localhost:5000${pet.image}`
+    ? `https://pet-care-backend-4llj.onrender.com${pet.image}`
     : pet.image;
 
   return (

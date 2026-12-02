@@ -1,5 +1,5 @@
-import { useState } from "react";
 import axios from "axios";
+import { useState } from "react";
 
 const AdminLogin = () => {
   const [formData, setFormData] = useState({
@@ -27,7 +27,7 @@ const AdminLogin = () => {
       setError("");
 
       const response = await axios.post(
-        "http://localhost:5000/api/admin/login",
+        "https://pet-care-backend-4llj.onrender.com/api/admin/login",
         formData
       );
 

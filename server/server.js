@@ -11,7 +11,9 @@ const userRoutes = require("./routes/userRoutes");
 const app = express();
 
 // Connect to MongoDB
-connectDB();
+connectDB().catch((error) => {
+  console.error("Database initialization error:", error);
+});
 
 // Middleware
 app.use(cors());

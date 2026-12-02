@@ -1,6 +1,6 @@
 
-import { useState } from "react";
 import axios from "axios";
+import { useState } from "react";
 
 const UserRegister = () => {
   const [formData, setFormData] = useState({
@@ -26,7 +26,7 @@ const UserRegister = () => {
 
     try {
       const response = await axios.post(
-        "http://localhost:5000/api/users/register",
+        "https://pet-care-backend-4llj.onrender.com/api/users/register",
         formData
       );
 

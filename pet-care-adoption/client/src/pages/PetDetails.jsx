@@ -1,5 +1,5 @@
-import { useEffect, useState } from "react";
 import axios from "axios";
+import { useEffect, useState } from "react";
 
 const PetDetails = ({ petId }) => {
   const [pet, setPet] = useState(null);
@@ -10,7 +10,7 @@ const PetDetails = ({ petId }) => {
     const fetchPet = async () => {
       try {
         const response = await axios.get(
-          `http://localhost:5000/api/pets/${petId}`
+          `https://pet-care-backend-4llj.onrender.com/api/pets/${petId}`
         );
 
         setPet(response.data);
@@ -38,7 +38,7 @@ const PetDetails = ({ petId }) => {
   }
 
   const imageUrl = pet.image?.startsWith("/uploads/")
-    ? `http://localhost:5000${pet.image}`
+    ? `https://pet-care-backend-4llj.onrender.com${pet.image}`
     : pet.image;
 
   return (
