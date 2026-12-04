@@ -42,8 +42,9 @@
         };
 
         // If an image was uploaded
+       // If an image was uploaded to Cloudinary
         if (req.file) {
-        petData.image = `/uploads/${req.file.filename}`;
+            petData.image = req.file.path;
         }
 
         const pet = await Pet.create(petData);

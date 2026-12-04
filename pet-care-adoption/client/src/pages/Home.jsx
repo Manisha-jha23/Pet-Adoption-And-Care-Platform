@@ -8,7 +8,8 @@ useEffect(() => {
   const fetchPets = async () => {
     try {
       const response = await axios.get(
-        "https://pet-care-backend-4llj.onrender.com/api/pets"
+        
+          "https://pet-care-backend-4llj.onrender.com/api/pets"
       );
 
       setPets(response.data.slice(0, 3));
@@ -94,8 +95,8 @@ useEffect(() => {
           <div className="featured-pets-grid">
             {pets.map((pet) => {
               const imageUrl = pet.image?.startsWith("/uploads/")
-                ? `https://pet-care-backend-4llj.onrender.com${pet.image}`
-                : pet.image;
+            ? `https://pet-care-backend-4llj.onrender.com${pet.image}`
+            : pet.image;
 
               return (
                 <div className="featured-pet-card" key={pet._id}>

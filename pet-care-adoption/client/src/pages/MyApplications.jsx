@@ -18,13 +18,13 @@ const MyApplications = () => {
 
       try {
         const response = await axios.get(
-          "https://pet-care-backend-4llj.onrender.com/api/adoptions/my-applications",
-          {
-            headers: {
-              Authorization: `Bearer ${token}`,
-            },
-          }
-        );
+        "https://pet-care-backend-4llj.onrender.com/api/adoptions/my-applications",
+        {
+          headers: {
+            Authorization: `Bearer ${token}`,
+          },
+        }
+      );
 
         setApplications(response.data);
       } catch (error) {

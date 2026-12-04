@@ -14,14 +14,15 @@ const AdminDashboard = () => {
     try {
       const token = localStorage.getItem("adminToken");
 
-const response = await axios.get(
-  "https://pet-care-backend-4llj.onrender.com/api/adoptions",
-  {
-    headers: {
-      Authorization: `Bearer ${token}`,
-    },
-  }
-);
+
+      const response = await axios.get(
+        "https://pet-care-backend-4llj.onrender.com/api/adoptions",
+        {
+          headers: {
+            Authorization: `Bearer ${token}`,
+          },
+        }
+      );
 
 
       setAdoptions(response.data);
@@ -37,7 +38,7 @@ const response = await axios.get(
     try {
       const token = localStorage.getItem("adminToken");
 
-    await axios.put(
+        await axios.put(
       `https://pet-care-backend-4llj.onrender.com/api/adoptions/${id}/status`,
       {
         status: status,

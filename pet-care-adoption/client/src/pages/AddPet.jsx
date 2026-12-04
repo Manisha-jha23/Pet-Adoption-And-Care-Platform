@@ -35,7 +35,9 @@ import { useState } from "react";
     // Submit form
     const handleSubmit = async (e) => {
         e.preventDefault();
-
+        console.log("Submit button clicked");
+            console.log("Form data:", formData);
+            console.log("Selected image:", image);
         if (!image) {
         setMessage("Please select a pet image.");
         return;
@@ -56,7 +58,8 @@ import { useState } from "react";
         data.append("description", formData.description);
         data.append("vaccinated", formData.vaccinated);
         data.append("image", image);
-
+        console.log("Sending POST request to backend...");
+        
         const response = await axios.post(
             "https://pet-care-backend-4llj.onrender.com/api/pets",
             data

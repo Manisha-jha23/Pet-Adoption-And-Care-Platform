@@ -10,9 +10,8 @@ const PetDetails = ({ petId }) => {
     const fetchPet = async () => {
       try {
         const response = await axios.get(
-          `https://pet-care-backend-4llj.onrender.com/api/pets/${petId}`
-        );
-
+  `https://pet-care-backend-4llj.onrender.com/api/pets/${petId}`
+);
         setPet(response.data);
       } catch (error) {
         console.error(error);
@@ -38,8 +37,8 @@ const PetDetails = ({ petId }) => {
   }
 
   const imageUrl = pet.image?.startsWith("/uploads/")
-    ? `https://pet-care-backend-4llj.onrender.com${pet.image}`
-    : pet.image;
+  ?  `https://pet-care-backend-4llj.onrender.com${pet.image}`
+  : pet.image;
 
   return (
     <div className="pet-details-page">
