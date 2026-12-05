@@ -1,4 +1,4 @@
-# 🐾 PetCare & Adoption Platform - Live website (https://petadoptionandcareplatform.vercel.app)
+# 🐾 PetCare & Adoption Platform - [Live website](https://petadoptionandcareplatform.vercel.app)
 
 A full-stack web application designed to make pet adoption easier and more organized. Users can browse available pets, register and log in, submit adoption applications, and track their application status. Administrators can manage pets and review adoption applications through an admin dashboard.
 
